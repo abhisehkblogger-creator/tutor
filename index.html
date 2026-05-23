@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Home Tutor Available</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+    color:#222;
+}
+
+header{
+    background:linear-gradient(135deg,#0b3d91,#1c5fd4);
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:18px;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:40px 0;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:30px;
+    font-size:32px;
+    color:#0b3d91;
+}
+
+.about{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    margin-bottom:40px;
+}
+
+.about p{
+    font-size:18px;
+    line-height:1.8;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    color:#0b3d91;
+    margin-bottom:15px;
+}
+
+.card ul{
+    padding-left:20px;
+}
+
+.card ul li{
+    margin-bottom:10px;
+    line-height:1.5;
+}
+
+.highlight{
+    color:#1c5fd4;
+    font-weight:bold;
+}
+
+.contact{
+    text-align:center;
+    background:#0b3d91;
+    color:white;
+    padding:35px 20px;
+    border-radius:15px;
+    margin-top:40px;
+}
+
+.contact h2{
+    margin-bottom:15px;
+}
+
+.phone{
+    font-size:30px;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+.btn{
+    margin-top:20px;
+    display:inline-block;
+    background:white;
+    color:#0b3d91;
+    padding:12px 25px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#dbe7ff;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#06255c;
+    color:white;
+    margin-top:40px;
+}
+
+@media(max-width:600px){
+    header h1{
+        font-size:30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>HOME TUTOR AVAILABLE</h1>
+    <p>Personalized Coaching for Classes 1st to 8th</p>
+</header>
+
+<div class="container">
+
+    <div class="about">
+        <h2 class="section-title">About Tutor</h2>
+        <p>
+            Dedicated and friendly home tutor currently pursuing 
+            <span class="highlight">B.Tech in CSE</span>. 
+            Strong academic background with 
+            <span class="highlight">95% in 10th Boards</span> and 
+            <span class="highlight">71% in 12th Science Stream</span>.
+            <br><br>
+            All subjects are taught for students from 
+            <span class="highlight">Class 1st to 8th</span> with easy explanations,
+            regular practice, homework help, and exam preparation.
+        </p>
+    </div>
+
+    <h2 class="section-title">What I Offer</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Subjects Taught</h3>
+            <ul>
+                <li>Mathematics</li>
+                <li>Science</li>
+                <li>English</li>
+                <li>Social Science</li>
+                <li>Hindi</li>
+                <li>Computer Basics</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Why Choose Me?</h3>
+            <ul>
+                <li>One-to-One Attention</li>
+                <li>Concept Clearing in Easy Way</li>
+                <li>Regular Tests & Progress Tracking</li>
+                <li>Homework Help</li>
+                <li>Exam Preparation & Guidance</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Classes Available</h3>
+            <ul>
+                <li>Class 1st to 8th</li>
+                <li>All Subjects Covered</li>
+                <li>Flexible Timing</li>
+                <li>Home Tuition Available</li>
+                <li>Friendly Teaching Style</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="contact">
+        <h2>Contact Now</h2>
+        <p>For Home Tuition Enquiry</p>
+        <div class="phone">📞 8826841373</div>
+
+        <a class="btn" href="tel:8826841373">Call Now</a>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Home Tutor Services | All Rights Reserved
+</footer>
+
+<script>
+console.log("Home Tutor Website Loaded Successfully");
+</script>
+
+</body>
+</html>
